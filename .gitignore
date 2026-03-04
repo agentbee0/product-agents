@@ -1,0 +1,18 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Claude local config (machine-specific)
+.claude/
+
+# Distribution archives (binaries, not source)
+dist/*.tar.gz
+dist/*.zip
+
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/

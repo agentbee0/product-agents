@@ -1,0 +1,22 @@
+{
+  "name": "epic-backlog-analyzer",
+  "version": "1.0.0",
+  "description": "Scores product backlog health across four weighted dimensions — epic structure quality, story categorization, sizing balance, and theme uniformity — and produces a prioritized findings report with severity and effort ratings.",
+  "author": {
+    "name": "agentbee0",
+    "url": "https://github.com/agentbee0/product-agents"
+  },
+  "homepage": "https://github.com/agentbee0/product-agents",
+  "repository": "https://github.com/agentbee0/product-agents",
+  "license": "MIT",
+  "keywords": [
+    "backlog",
+    "epic",
+    "product-management",
+    "tpm",
+    "agile",
+    "planning",
+    "health-score",
+    "story-mapping"
+  ]
+}

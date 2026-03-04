@@ -1,0 +1,548 @@
+{
+  "overall_health_score": 78.5,
+  "health_band": "needs_attention",
+  "dimension_scores": {
+    "epic_structure_quality": {
+      "score": 62.5,
+      "weight": 0.3,
+      "weighted": 18.75
+    },
+    "story_categorization": {
+      "score": 88.0,
+      "weight": 0.25,
+      "weighted": 22.0
+    },
+    "epic_sizing_balance": {
+      "score": 95.0,
+      "weight": 0.2,
+      "weighted": 19.0
+    },
+    "story_theme_uniformity": {
+      "score": 75.0,
+      "weight": 0.25,
+      "weighted": 18.75
+    }
+  },
+  "epic_scorecards": [
+    {
+      "epic": "Analytics Dashboard",
+      "structure_score": 100.0,
+      "sizing_score": 100.0,
+      "theme_score": 48.0,
+      "epic_score": 82.67,
+      "story_count": 8,
+      "total_points": 40.0
+    },
+    {
+      "epic": "Notification System",
+      "structure_score": 0.0,
+      "sizing_score": 80.0,
+      "theme_score": 96.0,
+      "epic_score": 58.67,
+      "story_count": 2,
+      "total_points": 6.0
+    },
+    {
+      "epic": "Payment Processing",
+      "structure_score": 50.0,
+      "sizing_score": 100.0,
+      "theme_score": 80.0,
+      "epic_score": 76.67,
+      "story_count": 6,
+      "total_points": 32.0
+    },
+    {
+      "epic": "User Authentication",
+      "structure_score": 100.0,
+      "sizing_score": 100.0,
+      "theme_score": 76.0,
+      "epic_score": 92.0,
+      "story_count": 6,
+      "total_points": 27.0
+    }
+  ],
+  "findings": [
+    {
+      "finding_id": "F001",
+      "type": "missing_epic_dod",
+      "epic": "Payment Processing",
+      "story": "",
+      "severity": "critical",
+      "recommendation": "Define a testable definition of done for epic 'Payment Processing'."
+    },
+    {
+      "finding_id": "F002",
+      "type": "missing_epic_scope",
+      "epic": "Payment Processing",
+      "story": "",
+      "severity": "high",
+      "recommendation": "Add scope boundaries and exclusions to epic 'Payment Processing'."
+    },
+    {
+      "finding_id": "F003",
+      "type": "missing_epic_goal",
+      "epic": "Notification System",
+      "story": "",
+      "severity": "critical",
+      "recommendation": "Add a clear goal statement to epic 'Notification System'."
+    },
+    {
+      "finding_id": "F004",
+      "type": "missing_epic_dod",
+      "epic": "Notification System",
+      "story": "",
+      "severity": "critical",
+      "recommendation": "Define a testable definition of done for epic 'Notification System'."
+    },
+    {
+      "finding_id": "F005",
+      "type": "missing_epic_scope",
+      "epic": "Notification System",
+      "story": "",
+      "severity": "high",
+      "recommendation": "Add scope boundaries and exclusions to epic 'Notification System'."
+    },
+    {
+      "finding_id": "F006",
+      "type": "missing_epic_outcome",
+      "epic": "Notification System",
+      "story": "",
+      "severity": "medium",
+      "recommendation": "Specify a measurable outcome metric for epic 'Notification System'."
+    },
+    {
+      "finding_id": "F007",
+      "type": "orphan_story",
+      "epic": "",
+      "story": "Configure CI/CD pipeline for automated deployment",
+      "severity": "critical",
+      "recommendation": "Story 'Configure CI/CD pipeline for automated deployment' has no parent epic. Assign to an epic."
+    },
+    {
+      "finding_id": "F008",
+      "type": "orphan_story",
+      "epic": "",
+      "story": "Set up application error monitoring with Sentry",
+      "severity": "critical",
+      "recommendation": "Story 'Set up application error monitoring with Sentry' has no parent epic. Assign to an epic."
+    },
+    {
+      "finding_id": "F009",
+      "type": "suspected_duplicate",
+      "epic": "User Authentication / Notification System",
+      "story": "Track repeated failed login attempts in security audit log ~ Track repeated failed login attempts for security audit",
+      "severity": "medium",
+      "recommendation": "Stories 'Track repeated failed login attempts in security audit log' (in 'User Authentication') and 'Track repeated failed login attempts for security audit' (in 'Notification System') appear duplicated."
+    },
+    {
+      "finding_id": "F010",
+      "type": "undersized_epic",
+      "epic": "Notification System",
+      "story": "",
+      "severity": "medium",
+      "recommendation": "Epic 'Notification System' has only 2 stories, 6 points. Consider merging into a related epic or reclassifying as a feature."
+    },
+    {
+      "finding_id": "F011",
+      "type": "theme_drift",
+      "epic": "User Authentication",
+      "story": "Build secure login form with email and password",
+      "severity": "high",
+      "recommendation": "Story 'Build secure login form with email and password' has 17% thematic overlap with epic 'User Authentication'. Review placement."
+    },
+    {
+      "finding_id": "F012",
+      "type": "theme_drift",
+      "epic": "User Authentication",
+      "story": "Integrate Google SSO authentication",
+      "severity": "high",
+      "recommendation": "Story 'Integrate Google SSO authentication' has 17% thematic overlap with epic 'User Authentication'. Review placement."
+    },
+    {
+      "finding_id": "F013",
+      "type": "theme_drift",
+      "epic": "User Authentication",
+      "story": "Enable SMS two-factor authentication",
+      "severity": "high",
+      "recommendation": "Story 'Enable SMS two-factor authentication' has 17% thematic overlap with epic 'User Authentication'. Review placement."
+    },
+    {
+      "finding_id": "F014",
+      "type": "theme_drift",
+      "epic": "User Authentication",
+      "story": "Implement password reset via email link",
+      "severity": "high",
+      "recommendation": "Story 'Implement password reset via email link' has 19% thematic overlap with epic 'User Authentication'. Review placement."
+    },
+    {
+      "finding_id": "F015",
+      "type": "theme_drift",
+      "epic": "User Authentication",
+      "story": "Add account lockout after repeated failed login attempts",
+      "severity": "high",
+      "recommendation": "Story 'Add account lockout after repeated failed login attempts' has 17% thematic overlap with epic 'User Authentication'. Review placement."
+    },
+    {
+      "finding_id": "F016",
+      "type": "theme_drift",
+      "epic": "User Authentication",
+      "story": "Track repeated failed login attempts in security audit log",
+      "severity": "high",
+      "recommendation": "Story 'Track repeated failed login attempts in security audit log' has 4% thematic overlap with epic 'User Authentication'. Review placement."
+    },
+    {
+      "finding_id": "F017",
+      "type": "theme_drift",
+      "epic": "Payment Processing",
+      "story": "Integrate Stripe payment gateway at checkout",
+      "severity": "high",
+      "recommendation": "Story 'Integrate Stripe payment gateway at checkout' has 11% thematic overlap with epic 'Payment Processing'. Review placement."
+    },
+    {
+      "finding_id": "F018",
+      "type": "theme_drift",
+      "epic": "Payment Processing",
+      "story": "Build checkout form with card validation",
+      "severity": "high",
+      "recommendation": "Story 'Build checkout form with card validation' has 11% thematic overlap with epic 'Payment Processing'. Review placement."
+    },
+    {
+      "finding_id": "F019",
+      "type": "theme_drift",
+      "epic": "Payment Processing",
+      "story": "Handle payment failure and retry logic",
+      "severity": "high",
+      "recommendation": "Story 'Handle payment failure and retry logic' has 9% thematic overlap with epic 'Payment Processing'. Review placement."
+    },
+    {
+      "finding_id": "F020",
+      "type": "theme_drift",
+      "epic": "Payment Processing",
+      "story": "Send payment confirmation email to customer",
+      "severity": "high",
+      "recommendation": "Story 'Send payment confirmation email to customer' has 10% thematic overlap with epic 'Payment Processing'. Review placement."
+    },
+    {
+      "finding_id": "F021",
+      "type": "theme_drift",
+      "epic": "Payment Processing",
+      "story": "Secure OAuth2 session management for authentication via SSO",
+      "severity": "high",
+      "recommendation": "Story 'Secure OAuth2 session management for authentication via SSO' has 4% thematic overlap with epic 'Payment Processing'. Review placement."
+    },
+    {
+      "finding_id": "F022",
+      "type": "theme_drift",
+      "epic": "Analytics Dashboard",
+      "story": "Build real-time active user chart",
+      "severity": "high",
+      "recommendation": "Story 'Build real-time active user chart' has 10% thematic overlap with epic 'Analytics Dashboard'. Review placement."
+    },
+    {
+      "finding_id": "F023",
+      "type": "theme_drift",
+      "epic": "Analytics Dashboard",
+      "story": "Add weekly cohort retention analysis",
+      "severity": "high",
+      "recommendation": "Story 'Add weekly cohort retention analysis' has 10% thematic overlap with epic 'Analytics Dashboard'. Review placement."
+    },
+    {
+      "finding_id": "F024",
+      "type": "theme_drift",
+      "epic": "Analytics Dashboard",
+      "story": "Implement event conversion funnel visualization",
+      "severity": "high",
+      "recommendation": "Story 'Implement event conversion funnel visualization' has 5% thematic overlap with epic 'Analytics Dashboard'. Review placement."
+    },
+    {
+      "finding_id": "F025",
+      "type": "theme_drift",
+      "epic": "Analytics Dashboard",
+      "story": "Create custom date range filter for all charts",
+      "severity": "high",
+      "recommendation": "Story 'Create custom date range filter for all charts' has 9% thematic overlap with epic 'Analytics Dashboard'. Review placement."
+    },
+    {
+      "finding_id": "F026",
+      "type": "theme_drift",
+      "epic": "Analytics Dashboard",
+      "story": "Export dashboard report data to CSV file",
+      "severity": "high",
+      "recommendation": "Story 'Export dashboard report data to CSV file' has 5% thematic overlap with epic 'Analytics Dashboard'. Review placement."
+    },
+    {
+      "finding_id": "F027",
+      "type": "theme_drift",
+      "epic": "Analytics Dashboard",
+      "story": "Add retention curve and churn metrics report",
+      "severity": "high",
+      "recommendation": "Story 'Add retention curve and churn metrics report' has 10% thematic overlap with epic 'Analytics Dashboard'. Review placement."
+    },
+    {
+      "finding_id": "F028",
+      "type": "theme_drift",
+      "epic": "Analytics Dashboard",
+      "story": "Process monthly billing invoice for analytics subscription",
+      "severity": "high",
+      "recommendation": "Story 'Process monthly billing invoice for analytics subscription' has 5% thematic overlap with epic 'Analytics Dashboard'. Review placement."
+    },
+    {
+      "finding_id": "F029",
+      "type": "theme_drift",
+      "epic": "Analytics Dashboard",
+      "story": "Configure AWS CloudWatch monitoring for dashboard alerts",
+      "severity": "high",
+      "recommendation": "Story 'Configure AWS CloudWatch monitoring for dashboard alerts' has 4% thematic overlap with epic 'Analytics Dashboard'. Review placement."
+    },
+    {
+      "finding_id": "F030",
+      "type": "mixed_persona",
+      "epic": "Analytics Dashboard",
+      "story": "",
+      "severity": "medium",
+      "recommendation": "Epic 'Analytics Dashboard' targets 3 personas (devops, finance, product-manager). Narrow to 1-2 primary personas."
+    },
+    {
+      "finding_id": "F031",
+      "type": "mixed_domain",
+      "epic": "Analytics Dashboard",
+      "story": "",
+      "severity": "medium",
+      "recommendation": "Epic 'Analytics Dashboard' spans 3 domains (analytics, billing, infra). Consider splitting by domain."
+    },
+    {
+      "finding_id": "F032",
+      "type": "theme_drift",
+      "epic": "Notification System",
+      "story": "Track repeated failed login attempts for security audit",
+      "severity": "high",
+      "recommendation": "Story 'Track repeated failed login attempts for security audit' has 0% thematic overlap with epic 'Notification System'. Review placement."
+    }
+  ],
+  "actions": [
+    {
+      "priority": 1,
+      "action": "Define a testable definition of done for epic 'Payment Processing'.",
+      "epic": "Payment Processing",
+      "type": "missing_epic_dod",
+      "effort": "low"
+    },
+    {
+      "priority": 2,
+      "action": "Add a clear goal statement to epic 'Notification System'.",
+      "epic": "Notification System",
+      "type": "missing_epic_goal",
+      "effort": "low"
+    },
+    {
+      "priority": 3,
+      "action": "Define a testable definition of done for epic 'Notification System'.",
+      "epic": "Notification System",
+      "type": "missing_epic_dod",
+      "effort": "low"
+    },
+    {
+      "priority": 4,
+      "action": "Story 'Configure CI/CD pipeline for automated deployment' has no parent epic. Assign to an epic.",
+      "epic": "",
+      "type": "orphan_story",
+      "effort": "low"
+    },
+    {
+      "priority": 5,
+      "action": "Story 'Set up application error monitoring with Sentry' has no parent epic. Assign to an epic.",
+      "epic": "",
+      "type": "orphan_story",
+      "effort": "low"
+    },
+    {
+      "priority": 6,
+      "action": "Add scope boundaries and exclusions to epic 'Payment Processing'.",
+      "epic": "Payment Processing",
+      "type": "missing_epic_scope",
+      "effort": "low"
+    },
+    {
+      "priority": 7,
+      "action": "Add scope boundaries and exclusions to epic 'Notification System'.",
+      "epic": "Notification System",
+      "type": "missing_epic_scope",
+      "effort": "low"
+    },
+    {
+      "priority": 8,
+      "action": "Story 'Build secure login form with email and password' has 17% thematic overlap with epic 'User Authentication'. Review placement.",
+      "epic": "User Authentication",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 9,
+      "action": "Story 'Integrate Google SSO authentication' has 17% thematic overlap with epic 'User Authentication'. Review placement.",
+      "epic": "User Authentication",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 10,
+      "action": "Story 'Enable SMS two-factor authentication' has 17% thematic overlap with epic 'User Authentication'. Review placement.",
+      "epic": "User Authentication",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 11,
+      "action": "Story 'Implement password reset via email link' has 19% thematic overlap with epic 'User Authentication'. Review placement.",
+      "epic": "User Authentication",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 12,
+      "action": "Story 'Add account lockout after repeated failed login attempts' has 17% thematic overlap with epic 'User Authentication'. Review placement.",
+      "epic": "User Authentication",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 13,
+      "action": "Story 'Track repeated failed login attempts in security audit log' has 4% thematic overlap with epic 'User Authentication'. Review placement.",
+      "epic": "User Authentication",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 14,
+      "action": "Story 'Integrate Stripe payment gateway at checkout' has 11% thematic overlap with epic 'Payment Processing'. Review placement.",
+      "epic": "Payment Processing",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 15,
+      "action": "Story 'Build checkout form with card validation' has 11% thematic overlap with epic 'Payment Processing'. Review placement.",
+      "epic": "Payment Processing",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 16,
+      "action": "Story 'Handle payment failure and retry logic' has 9% thematic overlap with epic 'Payment Processing'. Review placement.",
+      "epic": "Payment Processing",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 17,
+      "action": "Story 'Send payment confirmation email to customer' has 10% thematic overlap with epic 'Payment Processing'. Review placement.",
+      "epic": "Payment Processing",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 18,
+      "action": "Story 'Secure OAuth2 session management for authentication via SSO' has 4% thematic overlap with epic 'Payment Processing'. Review placement.",
+      "epic": "Payment Processing",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 19,
+      "action": "Story 'Build real-time active user chart' has 10% thematic overlap with epic 'Analytics Dashboard'. Review placement.",
+      "epic": "Analytics Dashboard",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 20,
+      "action": "Story 'Add weekly cohort retention analysis' has 10% thematic overlap with epic 'Analytics Dashboard'. Review placement.",
+      "epic": "Analytics Dashboard",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 21,
+      "action": "Story 'Implement event conversion funnel visualization' has 5% thematic overlap with epic 'Analytics Dashboard'. Review placement.",
+      "epic": "Analytics Dashboard",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 22,
+      "action": "Story 'Create custom date range filter for all charts' has 9% thematic overlap with epic 'Analytics Dashboard'. Review placement.",
+      "epic": "Analytics Dashboard",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 23,
+      "action": "Story 'Export dashboard report data to CSV file' has 5% thematic overlap with epic 'Analytics Dashboard'. Review placement.",
+      "epic": "Analytics Dashboard",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 24,
+      "action": "Story 'Add retention curve and churn metrics report' has 10% thematic overlap with epic 'Analytics Dashboard'. Review placement.",
+      "epic": "Analytics Dashboard",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 25,
+      "action": "Story 'Process monthly billing invoice for analytics subscription' has 5% thematic overlap with epic 'Analytics Dashboard'. Review placement.",
+      "epic": "Analytics Dashboard",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 26,
+      "action": "Story 'Configure AWS CloudWatch monitoring for dashboard alerts' has 4% thematic overlap with epic 'Analytics Dashboard'. Review placement.",
+      "epic": "Analytics Dashboard",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 27,
+      "action": "Story 'Track repeated failed login attempts for security audit' has 0% thematic overlap with epic 'Notification System'. Review placement.",
+      "epic": "Notification System",
+      "type": "theme_drift",
+      "effort": "medium"
+    },
+    {
+      "priority": 28,
+      "action": "Specify a measurable outcome metric for epic 'Notification System'.",
+      "epic": "Notification System",
+      "type": "missing_epic_outcome",
+      "effort": "low"
+    },
+    {
+      "priority": 29,
+      "action": "Stories 'Track repeated failed login attempts in security audit log' (in 'User Authentication') and 'Track repeated failed login attempts for security audit' (in 'Notification System') appear duplicated.",
+      "epic": "User Authentication / Notification System",
+      "type": "suspected_duplicate",
+      "effort": "medium"
+    },
+    {
+      "priority": 30,
+      "action": "Epic 'Notification System' has only 2 stories, 6 points. Consider merging into a related epic or reclassifying as a feature.",
+      "epic": "Notification System",
+      "type": "undersized_epic",
+      "effort": "medium"
+    },
+    {
+      "priority": 31,
+      "action": "Epic 'Analytics Dashboard' targets 3 personas (devops, finance, product-manager). Narrow to 1-2 primary personas.",
+      "epic": "Analytics Dashboard",
+      "type": "mixed_persona",
+      "effort": "high"
+    },
+    {
+      "priority": 32,
+      "action": "Epic 'Analytics Dashboard' spans 3 domains (analytics, billing, infra). Consider splitting by domain.",
+      "epic": "Analytics Dashboard",
+      "type": "mixed_domain",
+      "effort": "high"
+    }
+  ]
+}
